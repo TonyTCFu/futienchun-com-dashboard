@@ -1,0 +1,9 @@
+﻿execution_date,symbol,name,buy_reference_price,shares,gross_amount,buy_commission_estimate,buy_tax_estimate,total_buy_cost,future_sell_tax_estimate,status
+2026-12-11,2881,富邦金,114.0000,7,798.00,1.15,0.00,799.15,2.39,simulated_position
+2026-12-11,00713,元大台灣高息低波,59.7500,42,2509.50,3.61,0.00,2513.11,2.48,simulated_position
+2026-12-11,2882,國泰金,91.5000,40,3660.00,5.25,0.00,3665.25,10.99,simulated_position
+2026-12-11,00878,國泰永續高股息,33.2500,207,6882.75,9.78,0.00,6892.53,6.95,simulated_position
+2026-12-11,0056,元大高股息,52.9108,20,1058.21,1.44,0.00,1059.66,1.53,simulated_position
+2026-12-11,00919,群益台灣精選高息,30.4392,186,5661.70,8.02,0.00,5669.72,7.01,simulated_position
+2026-12-11,1301,台塑,52.5000,40,2100.00,2.99,0.00,2102.99,6.26,simulated_position
+2026-12-11,0050,元大台灣50,107.6000,2,215.20,0.31,0.00,215.51,0.21,simulated_position
