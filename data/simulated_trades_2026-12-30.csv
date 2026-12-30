@@ -1,0 +1,4 @@
+﻿trade_id,trade_date,symbol,name,action,shares,trade_price,gross_amount,fee,tax,net_amount,realized_cost,realized_pnl,remaining_shares,reason,status
+paper-20261230-0056-sell-01-fea5ca886f,2026-12-30,0056,元大高股息,sell,1,45.7600,45.76,0.00,0.00,45.76,52.98,-7.23,1,模拟盘连续收盘亏损超过约 6%，已连续观察至少 2 天，建议先减码 25%。,executed
+paper-20261230-00878-sell-01-8e5df3ebfd,2026-12-30,00878,國泰永續高股息,sell,7,28.4200,198.94,0.00,0.00,198.94,233.08,-34.14,20,模拟盘连续收盘亏损超过约 6%，已连续观察至少 2 天，建议先减码 25%。,executed
+paper-20261230-00919-sell-01-cbb1a90a67,2026-12-30,00919,群益台灣精選高息,sell,6,26.3700,158.22,0.00,0.00,158.22,182.89,-24.67,18,模拟盘连续收盘亏损超过约 6%，已连续观察至少 2 天，建议先减码 25%。,executed
