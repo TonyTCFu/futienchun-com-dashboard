@@ -1,0 +1,10 @@
+market_date=2026-12-31
+market_mode=close
+market_source=shioaji
+quote_time=2026-12-31
+total_cost=9689.91
+current_market_value=9913.91
+unrealized_pnl=224.00
+unrealized_pnl_pct=0.023117
+quote_count=7
+missing_count=0
